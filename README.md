@@ -1,41 +1,26 @@
 # AI for Physics
 
-Machine learning and artificial intelligence for computational physics,
-materials science, and atomistic modelling.
+Machine learning and artificial intelligence for computational physics, materials science, and atomistic modelling.
 
-This repository develops a progressive AI-for-science workflow,
-starting from interpretable materials machine learning and advancing
-toward graph neural networks, equivariant models, machine-learned
-interatomic potentials, active learning, and AI models for
-time-dependent quantum dynamics.
+This repository develops a progressive AI-for-science workflow, starting from interpretable materials machine learning and advancing toward graph neural networks, equivariant models, machine-learned interatomic potentials, active learning, and AI models for time-dependent quantum dynamics.
 
 ## Background
 
-My research background is in computational materials physics,
-real-time time-dependent density functional theory (RT-TDDFT),
-electronic structure, ultrafast magnetism, quantum transport,
-2D materials, and spintronics.
+My research background is in computational materials physics, real-time time-dependent density functional theory (RT-TDDFT), electronic structure, ultrafast magnetism, quantum transport, 2D materials, and spintronics.
 
-The objective of this repository is to connect that physics foundation
-with modern machine learning and AI methods.
+The objective of this repository is to connect that physics foundation with modern machine learning and AI methods.
 
 ---
 
 ## Project 01: Materials Property Prediction
 
-**Notebook:** `notebooks/01_materials_ml_basics.ipynb`
+**Notebook:** [`notebooks/01_materials_ml_basics.ipynb`](notebooks/01_materials_ml_basics.ipynb)
 
-A composition-based machine-learning workflow for predicting
-experimentally measured material band gaps using the Matbench
-experimental band-gap dataset.
+A composition-based machine-learning workflow for predicting experimentally measured material band gaps using the Matbench experimental band-gap dataset.
 
 ### Workflow
 
-Chemical composition  
-→ Magpie materials descriptors  
-→ Random Forest classification/regression  
-→ model validation  
-→ prediction analysis
+**Chemical composition → Magpie materials descriptors → Random Forest classification/regression → model validation → prediction analysis**
 
 ### Methods
 
@@ -44,8 +29,8 @@ Chemical composition
 - scikit-learn
 - Random Forest classification
 - Random Forest regression
-- train/test validation
-- error analysis
+- Train/test validation
+- Error analysis
 
 ### Key observations
 
@@ -53,62 +38,51 @@ The dataset contains both zero-gap and finite-gap materials.
 
 A two-stage approach was investigated:
 
-1. classify materials as zero-gap or finite-gap;
-2. predict the magnitude of the band gap for finite-gap materials.
+1. Classify materials as zero-gap or finite-gap.
+2. Predict the magnitude of the band gap for finite-gap materials.
 
-For the finite-gap regression problem, the Random Forest achieved
-approximately:
+For the finite-gap regression problem, the Random Forest achieved approximately:
 
-- MAE: 0.40 eV
-- RMSE: 0.65 eV
-- R²: 0.80
+- **MAE:** 0.40 eV
+- **RMSE:** 0.65 eV
+- **R²:** 0.80
 
 ---
 
 ## Project 02: Explainable Machine Learning for Materials
 
-**Notebook:** `notebooks/02_model_interpretability.ipynb`
+**Notebook:** [`notebooks/02_model_interpretability.ipynb`](notebooks/02_model_interpretability.ipynb)
 
-This project investigates *why* the machine-learning model makes its
-predictions rather than treating the model as a black box.
+This project investigates *why* the machine-learning model makes its predictions rather than treating the model as a black box.
 
 ### Explainability methods
 
 - Random Forest built-in feature importance
-- permutation feature importance
-- descriptor correlation analysis
+- Permutation feature importance
+- Descriptor correlation analysis
 - SHAP global interpretation
 - SHAP local interpretation
-- systematic analysis of model successes and failures
+- Systematic analysis of model successes and failures
 
 ### Main result
 
-Atomic-size, electronegativity, and valence-electron descriptors were
-among the most influential composition features for band-gap
-prediction.
+Atomic-size, electronegativity, and valence-electron descriptors were among the most influential composition features for band-gap prediction.
 
-Across built-in importance, permutation importance, and SHAP analysis,
-covalent-radius information emerged as a particularly important
-descriptor in the trained model.
+Across built-in importance, permutation importance, and SHAP analysis, covalent-radius information emerged as a particularly important descriptor in the trained model.
 
-SHAP analysis also showed that the direction and magnitude of feature
-contributions vary strongly between individual materials.
+SHAP analysis also showed that the direction and magnitude of feature contributions vary strongly between individual materials.
 
 ### Model failure analysis
 
 Local SHAP explanations were used to compare:
 
-- a nearly exact prediction;
-- the largest band-gap underprediction;
-- the largest overprediction.
+- A nearly exact prediction
+- The largest band-gap underprediction
+- The largest overprediction
 
-These cases demonstrate an important limitation of composition-only
-machine learning: chemical composition descriptors do not explicitly
-represent crystal structure, local atomic environments, magnetic order,
-or detailed electronic structure.
+These cases demonstrate an important limitation of composition-only machine learning: chemical composition descriptors do not explicitly represent crystal structure, local atomic environments, magnetic order, or detailed electronic structure.
 
-This motivates the next stage of the project: structure-aware machine
-learning and graph neural networks.
+This motivates the next stage of the project: structure-aware machine learning and graph neural networks.
 
 ---
 
@@ -124,3 +98,4 @@ AI-for-Physics/
 │   └── 02_model_interpretability.ipynb
 ├── src/
 └── results/
+```
