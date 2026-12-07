@@ -99,3 +99,86 @@ AI-for-Physics/
 ├── src/
 └── results/
 ```
+---
+
+## Technology Stack
+
+### Machine Learning
+
+- Python
+- NumPy
+- Pandas
+- scikit-learn
+- SHAP
+
+### Materials Informatics
+
+- Pymatgen
+- Matminer
+- ASE
+
+### Scientific Computing
+
+- JupyterLab
+- Matplotlib
+- Git and GitHub
+
+---
+
+## AI-for-Physics Roadmap
+
+### Completed
+
+- [x] Materials datasets and preprocessing
+- [x] Composition-based descriptors
+- [x] Regression and classification
+- [x] Random Forest models
+- [x] Model validation and error analysis
+- [x] Feature importance
+- [x] Permutation importance
+- [x] SHAP global interpretation
+- [x] SHAP local interpretation
+- [x] Analysis of model failures
+
+### Next stages
+
+- [ ] Cross-validation and uncertainty quantification
+- [ ] Applicability-domain analysis
+- [ ] Candidate ranking and materials screening
+- [ ] PyTorch deep learning
+- [ ] Graph neural networks
+- [ ] E(3)-equivariant atomistic models
+- [ ] Machine-learned interatomic potentials
+- [ ] Active-learning-driven materials discovery
+- [ ] AI for magnetic and 2D material interfaces
+- [ ] AI surrogate models for RT-TDDFT
+
+---
+
+## Research Direction
+
+The long-term objective is to combine:
+
+**First-principles physics + atomistic modelling + modern artificial intelligence**
+
+for predictive modelling and discovery of quantum, magnetic, and low-dimensional materials.
+
+Particular research interests include:
+
+- Magnetic and 2D material interfaces
+- Exchange interactions and magnetic anisotropy
+- Spin-dependent quantum transport
+- Machine-learned interatomic potentials
+- AI-assisted materials screening
+- Surrogate models for computationally expensive first-principles and time-dependent simulations
+
+---
+
+## Author
+
+**Mohamed F. Elhanoty, PhD**
+
+Research Scientist | AI for Physical Sciences | Computational Materials Physics | RT-TDDFT | Quantum Materials | Spintronics
+
+- [GitHub Profile](https://github.com/MohamedElhanoty)
+- [Google Scholar](https://scholar.google.com/citations?user=G3Z2KWoAAAAJ)
